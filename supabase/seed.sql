@@ -1,0 +1,6 @@
+-- SIM-PKB tidak memakai data dummy. Satu-satunya langkah awal adalah menjadikan
+-- akun pertama sebagai Admin SETELAH akun itu mendaftar/login sekali:
+--
+-- update public.profiles set role = 'admin' where email = 'admin.anda@gmail.com';
+--
+-- Role Penguji diberikan oleh Admin dari menu "Pengguna" di aplikasi.

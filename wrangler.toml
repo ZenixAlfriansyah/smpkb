@@ -1,0 +1,28 @@
+name = "sim-pkb"
+main = "worker/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Frontend hasil `vite build` disajikan sebagai static assets.
+# Hanya /api/* yang dijalankan Worker; rute lain jatuh ke index.html (SPA fallback),
+# sehingga refresh di /dashboard atau /kendaraan tidak 404.
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+# Variabel NON-RAHASIA. Ganti dengan nilai proyek Anda.
+[vars]
+SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co"
+SUPABASE_ANON_KEY = "YOUR-SUPABASE-ANON-OR-PUBLISHABLE-KEY"
+SITE_URL = "https://sim-pkb.YOUR-SUBDOMAIN.workers.dev"
+
+# RAHASIA (jangan ditulis di sini) — set dengan:
+#   npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+#   npx wrangler secret put TURNSTILE_SECRET_KEY
+
+# Domain kustom (opsional):
+# [[routes]]
+# pattern = "pkb.instansi.go.id"
+# custom_domain = true
