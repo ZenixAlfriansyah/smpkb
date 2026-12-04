@@ -14,9 +14,9 @@ run_worker_first = ["/api/*"]
 
 # Variabel NON-RAHASIA. Ganti dengan nilai proyek Anda.
 [vars]
-SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co"
-SUPABASE_ANON_KEY = "YOUR-SUPABASE-ANON-OR-PUBLISHABLE-KEY"
-SITE_URL = "https://sim-pkb.YOUR-SUBDOMAIN.workers.dev"
+SUPABASE_URL = "https://lllfbxkofuwgluczkrgx.supabase.co"
+SUPABASE_ANON_KEY = "sb_publishable_pswhC32F2fmiEW8SO1U9jA_JfOA7VVA"
+SITE_URL = "https://sim-pkb.hafisal2235.workers.dev"
 
 # RAHASIA (jangan ditulis di sini) — set dengan:
 #   npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY
